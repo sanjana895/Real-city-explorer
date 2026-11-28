@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real City Explorer</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <main>
+        <h1>🌍 Real City Explorer</h1>
+        <p>Find real places near you with real photos and real distances.</p>
+        <button id="getStartedBtn">Get Started</button>
+        <a href="MoodCityExplorer.zip" download class="download-btn">⬇️ Download App</a>
+        <p class="small-note">Uses free public data from Wikipedia and OpenStreetMap. Needs internet.</p>
+    </main>
+    <script>
+        document.getElementById('getStartedBtn').addEventListener('click', function() {
+            window.location.href = 'explore.html';
+        });
+    </script>
+</body>
+</html>
